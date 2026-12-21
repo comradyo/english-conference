@@ -1,5 +1,15 @@
 # Сервис регистрации для конференции по английскому языку
 
+Подробная документация проекта вынесена в [Wiki](wiki/Home.md):
+
+- [Архитектура](wiki/Architecture.md)
+- [Быстрый старт](wiki/Getting-Started.md)
+- [Конфигурация](wiki/Configuration.md)
+- [Роли и сценарии](wiki/User-Guide.md)
+- [MongoDB и фоновые очереди](wiki/Data-and-Queues.md)
+- [Разработка и эксплуатация](wiki/Development-and-Operations.md)
+- [Legacy-компоненты](wiki/Legacy.md)
+
 Проект имеет две части:
 
 - стек из `api` и `worker` для приёма Tilda webhook и фоновой обработки файлов (**_legacy_**);
